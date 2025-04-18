@@ -1,0 +1,11 @@
+Algorithm,Time (seconds),Operations,Comparisons
+Radix Sort Base 10,0.1867,181000571,45000150
+Radix Sort Base 2^16,0.052792,37786428,9196608
+Merge Sort,0.192837,105000048,69060466
+Shell Sort,0.349738,167907139,111938099
+Shell Sort (Ciura),0.253735,89675741,59783829
+Count Sort,2e-06,0,0
+Heap Sort,0.186936,110248316,57469021
+QuickSort (middle pivot),0.076892,29775265,22538915
+QuickSort (median of 3),0.081662,33076969,26745691
+QuickSort (median of 5),0.297264,43852516,29287169
